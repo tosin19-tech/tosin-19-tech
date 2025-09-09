@@ -1,6 +1,6 @@
 # tosin-19-tech
 Tosin the Data Analyst
-Hi, I'm Tosin!
+
 
 I'm a passionate aspiring data analyst with a focus on:
 
