@@ -1,5 +1,4 @@
-# tosin-19-tech
-Tosin the Data Analyst
+# Tosin the Data Analyst
 
 
 I'm a passionate aspiring data analyst with a focus on:
